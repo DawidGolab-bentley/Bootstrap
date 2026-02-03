@@ -1,0 +1,62 @@
+{
+  "Bootstrap": [
+    {
+      "IsPrimary": true,
+      "Name": "CSharpConsoleApp",
+      "RepoType": "git",
+      "LocalDir": "CSharpConsoleApp"
+    },
+    {
+      "IsPrimary": false,
+      "Name": "BentleyBuild",
+      "RepoType": "Git",
+      "LocalDir": "BentleyBuild"
+    },
+    {
+      "IsPrimary": false,
+      "Name": "bsicommon",
+      "RepoType": "Git",
+      "LocalDir": "bsicommon"
+    },
+    {
+      "IsPrimary": false,
+      "Name": "BuildStrategies",
+      "RepoType": "Git",
+      "LocalDir": "BuildStrategies"
+    }
+  ],
+  "GitRepositories": [
+    {
+      "Branch": "main",
+      "FromLkgs": false,
+      "Guid": "0",
+      "Name": "CSharpConsoleApp",
+      "Url": "https://github.com/DawidGolab-bentley/CSharpConsoleApp",
+      "UseBranch": true
+    },
+    {
+      "Branch": "master",
+      "FromLkgs": false,
+      "Guid": "0",
+      "Name": "bentleybuild",
+      "Url": "https://bentleycs@dev.azure.com/bentleycs/Common/_git/BentleyBuild",
+      "UseBranch": true
+    },
+    {
+      "Branch": "powerplatform-bb3",
+      "FromLkgs": false,
+      "Guid": "0",
+      "Name": "bsicommon",
+      "Url": "https://bentleycs@dev.azure.com/bentleycs/Common/_git/bsicommon",
+      "UseBranch": true
+    },
+    {
+      "Branch": "main",
+      "FromLkgs": false,
+      "Guid": "0",
+      "Name": "BuildStrategies",
+      "Url": "https://github.com/DawidGolab-bentley/BuildStrategies",
+      "UseBranch": true
+    }
+  ]
+}
