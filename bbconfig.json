@@ -2,9 +2,9 @@
   "Bootstrap": [
     {
       "IsPrimary": true,
-      "Name": "CSharpConsoleApp",
+      "Name": "CppConsoleApp",
       "RepoType": "git",
-      "LocalDir": "CSharpConsoleApp"
+      "LocalDir": "CppConsoleApp"
     },
     {
       "IsPrimary": false,
@@ -30,8 +30,8 @@
       "Branch": "main",
       "FromLkgs": false,
       "Guid": "0",
-      "Name": "CSharpConsoleApp",
-      "Url": "https://github.com/DawidGolab-bentley/CSharpConsoleApp",
+      "Name": "CppConsoleApp",
+      "Url": "https://github.com/DawidGolab-bentley/CppConsoleApp",
       "UseBranch": true
     },
     {
@@ -59,4 +59,5 @@
       "UseBranch": true
     }
   ]
+
 }
